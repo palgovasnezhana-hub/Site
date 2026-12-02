@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100d12">
+<title>NOIR — пространство эстетики 18+</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--bg:#100d12;--panel:#19141b;--muted:#b7aeb8;--gold:#d8b77b;--gold2:#f1d9a9;--line:rgba(216,183,123,.22);--white:#f8f3ed}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Manrope,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 78% 10%,rgba(116,52,83,.2),transparent 36%),radial-gradient(ellipse at 12% 65%,rgba(137,100,55,.12),transparent 34%)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.logo{font-size:21px;letter-spacing:.28em;font-weight:800}.logo span{color:var(--gold)}
+nav{display:flex;gap:30px;color:#d4cbd3;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+nav a{transition:.25s}nav a:hover{color:var(--gold)}
+.header-cta,.btn{border:1px solid var(--gold);padding:13px 20px;border-radius:2px;color:var(--gold2);font-size:11px;letter-spacing:.15em;text-transform:uppercase;transition:.3s;display:inline-flex;align-items:center;justify-content:center;gap:9px}
+.header-cta:hover,.btn:hover{background:var(--gold);color:#171117;box-shadow:0 0 28px #d8b77b44}
+.hero{min-height:650px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding:70px 0 80px;position:relative}
+.kicker{color:var(--gold);font-size:10px;letter-spacing:.3em;text-transform:uppercase;display:flex;align-items:center;gap:12px}.kicker:before{content:"";width:32px;height:1px;background:var(--gold)}
+h1{font-family:"Playfair Display",serif;font-size:clamp(54px,7vw,92px);line-height:.98;font-weight:500;letter-spacing:-.035em;margin:25px 0}
+h1 em{color:var(--gold2);font-weight:500}.hero p{max-width:470px;color:var(--muted);font-size:14px;line-height:1.9;margin:0 0 32px}
+.hero-art{height:480px;position:relative;display:grid;place-items:center}
+.orbit{position:absolute;width:410px;height:410px;border:1px solid rgba(216,183,123,.22);border-radius:50%;animation:spin 32s linear infinite}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(216,183,123,.14);border-radius:50%;inset:35px}
+.orbit:after{inset:75px}
+.art-glow{position:absolute;width:300px;height:360px;background:radial-gradient(ellipse,rgba(152,73,105,.34),rgba(216,183,123,.12) 38%,transparent 70%);filter:blur(16px)}
+.bottle{position:relative;width:190px;height:310px;border-radius:48px 48px 30px 30px;background:linear-gradient(110deg,#33232f,#171319 42%,#604052 72%,#211821);border:1px solid #b98d6a88;box-shadow:inset 10px 0 25px #fff1,inset -15px 0 30px #0008,0 35px 70px #000b;transform:rotate(-9deg);animation:float 5s ease-in-out infinite}
+.bottle:before{content:"";position:absolute;top:-38px;left:48px;width:94px;height:48px;border-radius:8px 8px 3px 3px;background:linear-gradient(90deg,#6d4a4e,#d2b17c,#6e4b51);border:1px solid #e3c994}
+.bottle:after{content:"NOIR\\A PRIVATE";white-space:pre;position:absolute;top:115px;left:0;right:0;text-align:center;font-family:"Playfair Display",serif;font-size:22px;line-height:1.8;letter-spacing:.18em;color:#e7c994;text-shadow:0 2px 8px #000}
+.spark{position:absolute;color:var(--gold2);font-size:22px;animation:twinkle 3s ease-in-out infinite}.s1{top:65px;left:17%}.s2{right:12%;top:120px;animation-delay:1s}.s3{bottom:65px;left:20%;animation-delay:1.8s}
+.art-caption{position:absolute;right:0;bottom:15px;color:#a99ba7;font-size:9px;letter-spacing:.25em;text-transform:uppercase;writing-mode:vertical-rl}
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;color:#c9bdc6;font-size:10px;letter-spacing:.18em;text-transform:uppercase}
+.strip span:before{content:"✦";color:var(--gold);margin-right:12px}
+section{padding:100px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:38px}
+h2{font-family:"Playfair Display",serif;font-size:clamp(38px,5vw,58px);font-weight:500;margin:13px 0 0;letter-spacing:-.025em}
+.section-head p{max-width:360px;color:var(--muted);font-size:12px;line-height:1.8;margin:0}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.product{background:linear-gradient(145deg,#211923,#151117);border:1px solid var(--line);min-height:300px;padding:24px;position:relative;overflow:hidden;transition:.35s}
+.product:hover{transform:translateY(-7px);border-color:#d8b77b88;box-shadow:0 20px 55px #0006}
+.product-visual{height:170px;display:grid;place-items:center;position:relative;margin-bottom:18px}
+.product-visual:before{content:"";position:absolute;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,#a36d7a33,transparent 70%)}
+.shape{width:90px;height:130px;border-radius:45% 45% 35% 35%;background:linear-gradient(120deg,#6e4857,#211820 45%,#c39a79);border:1px solid #d8b77b77;box-shadow:inset 8px 0 16px #fff2,0 20px 40px #0009;transform:rotate(13deg);position:relative}
+.shape.round{width:120px;height:120px;border-radius:50%;background:linear-gradient(135deg,#c8a77b,#392530 55%,#18131a)}
+.shape.tube{width:58px;height:142px;border-radius:12px;background:linear-gradient(90deg,#3d2734,#b28a72,#2b1b28)}
+.product small{color:var(--gold);font-size:9px;letter-spacing:.2em;text-transform:uppercase}.product h3{font-family:"Playfair Display",serif;font-size:23px;font-weight:500;margin:8px 0}.product p{color:var(--muted);font-size:11px;line-height:1.7;margin:0}
+.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px;align-items:center;background:linear-gradient(110deg,rgba(74,40,59,.2),transparent)}
+.about-mark{height:300px;border:1px solid var(--line);display:grid;place-items:center;position:relative;background:radial-gradient(ellipse,rgba(155,95,112,.22),transparent 68%)}
+.about-mark strong{font-family:"Playfair Display",serif;font-size:86px;font-weight:500;color:var(--gold);letter-spacing:.08em}
+.about-mark:after{content:"EST. WITH TASTE";position:absolute;bottom:22px;font-size:9px;letter-spacing:.3em;color:#c4b4bf}
+.about-copy p{color:var(--muted);font-size:13px;line-height:2;max-width:550px}.values{display:flex;gap:28px;margin-top:28px;flex-wrap:wrap}.values b{display:block;color:var(--gold2);font-family:"Playfair Display",serif;font-size:20px;font-weight:500}.values span{font-size:9px;color:#aa9ca8;letter-spacing:.12em;text-transform:uppercase}
+.contact{padding:78px 0 90px;text-align:center;border-top:1px solid var(--line);background:radial-gradient(ellipse at center,rgba(104,57,78,.2),transparent 65%)}
+.contact h2{margin-bottom:15px}.contact p{color:var(--muted);font-size:13px;margin:0 auto 28px;max-width:440px;line-height:1.8}
+footer{border-top:1px solid var(--line);padding:24px 0;color:#8f828e;font-size:9px;letter-spacing:.12em;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.age{position:fixed;inset:0;background:#0c090deF;z-index:10;display:grid;place-items:center;padding:20px;backdrop-filter:blur(12px)}
+.age-card{width:min(420px,100%);padding:42px 32px;text-align:center;background:#19131b;border:1px solid var(--line);box-shadow:0 25px 100px #000}
+.age-card .logo{margin-bottom:25px}.age-card h2{font-size:34px;margin:0 0 12px}.age-card p{font-size:12px;line-height:1.8;color:var(--muted);margin-bottom:25px}.age-actions{display:flex;gap:10px}.age-actions button{flex:1;cursor:pointer;background:transparent;font:inherit}
+.no{border:1px solid #665b65;color:#b5aab4;padding:13px}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-9deg)}50%{transform:translateY(-17px) rotate(-5deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes twinkle{0%,100%{opacity:.35;transform:scale(.8)}50%{opacity:1;transform:scale(1.2)}}
+@media(max-width:760px){.wrap{width:min(100% - 32px,560px)}header{height:70px}nav{display:none}.header-cta{padding:11px 13px;font-size:9px}.hero{grid-template-columns:1fr;padding:60px 0 40px;gap:0}.hero-copy{text-align:center}.kicker{justify-content:center}h1{font-size:64px}.hero p{margin-left:auto;margin-right:auto}.hero-art{height:380px}.orbit{width:320px;height:320px}.bottle{transform:scale(.82) rotate(-9deg)}.art-caption{right:5px}.strip{justify-content:center;text-align:center;font-size:8px}.strip span{width:44%;}.section-head{display:block}.section-head p{margin-top:18px}.products{grid-template-columns:1fr;gap:14px}.product{min-height:280px}.product-visual{height:145px}.about{grid-template-columns:1fr;gap:35px;padding:70px 0}.about-mark{height:220px}.about-mark strong{font-size:70px}section{padding:75px 0}.contact{padding:70px 0}footer{justify-content:center;text-align:center}}
+</style>
+</head>
+<body>
+<div class="age" id="ageGate">
+  <div class="age-card">
+    <div class="logo">NOIR<span>.</span></div>
+    <div class="kicker" style="justify-content:center">PRIVATE EXPERIENCE</div>
+    <h2>Вам уже есть 18?</h2>
+    <p>Сайт предназначен исключительно для совершеннолетних посетителей. Подтвердите, что вам исполнилось 18 лет.</p>
+    <div class="age-actions">
+      <button class="btn" onclick="enterSite()">Да, мне есть 18</button>
+      <button class="no" onclick="leaveSite()">Нет</button>
+    </div>
+  </div>
+</div>
+<header class="wrap">
+  <a class="logo" href="#">NOIR<span>.</span></a>
+  <nav><a href="#about">О нас</a><a href="#collection">Категории</a><a href="#contact">Контакты</a></nav>
+  <a class="header-cta" href="https://t.me/vano5569" target="_blank" rel="noopener">Связаться <span>↗</span></a>
+</header>
+<main>
+<section class="hero wrap">
+  <div class="hero-copy">
+    <div class="kicker">Эстетика личного пространства</div>
+    <h1>Искусство<br><em>быть собой.</em></h1>
+    <p>Место, где эстетика встречается с комфортом. Продуманная подборка, деликатный сервис и внимание к каждой детали.</p>
+    <a class="btn" href="#collection">Открыть коллекцию <span>↗</span></a>
+  </div>
+  <div class="hero-art" aria-label="Абстрактный премиальный флакон">
+    <div class="art-glow"></div><div class="orbit"></div><div class="bottle"></div>
+    <span class="spark s1">✧</span><span class="spark s2">✦</span><span class="spark s3">✧</span>
+    <div class="art-caption">PRIVATE · PREMIUM · 18+</div>
+  </div>
+</section>
+<div class="strip wrap"><span>Деликатный сервис</span><span>Премиальная эстетика</span><span>Только 18+</span><span>Конфиденциальность</span></div>
+<section class="wrap" id="collection">
+  <div class="section-head"><div><div class="kicker">Подборка</div><h2>Категории</h2></div><p>Лаконичная витрина основных направлений. Подробности и наличие можно уточнить у консультанта.</p></div>
+  <div class="products">
+    <article class="product"><div class="product-visual"><div class="shape"></div></div><small>01 / Коллекция</small><h3>Эстетика образа</h3><p>Стильные решения и детали для особенного настроения.</p></article>
+    <article class="product"><div class="product-visual"><div class="shape round"></div></div><small>02 / Коллекция</small><h3>Аксессуары</h3><p>Выразительные акценты, в которых важна каждая деталь.</p></article>
+    <article class="product"><div class="product-visual"><div class="shape tube"></div></div><small>03 / Коллекция</small><h3>Уход и комфорт</h3><p>Товары для личного ухода и заботы о себе.</p></article>
+  </div>
+</section>
+<section class="about" id="about"><div class="wrap" style="display:contents">
+  <div class="about-mark"><strong>N.</strong></div>
+  <div class="about-copy"><div class="kicker">О пространстве</div><h2>Больше, чем<br><em style="color:var(--gold2)">магазин.</em></h2><p>NOIR — это современный взгляд на магазин для взрослых: без лишнего шума, с уважением к личным границам и вниманием к качеству сервиса. Мы ценим приватность, честную коммуникацию и красивую подачу.</p><div class="values"><div><b>18+</b><span>Только для взрослых</span></div><div><b>01:01</b><span>Внимание к деталям</span></div><div><b>100%</b><span>Деликатность</span></div></div></div>
+</div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="kicker" style="justify-content:center">Будем на связи</div><h2>Начнём знакомство?</h2><p>Задайте вопрос, уточните ассортимент или получите консультацию в удобном формате.</p><a class="btn" href="https://t.me/vano5569" target="_blank" rel="noopener">Написать в Telegram ↗</a><p style="margin:18px auto 0;color:#a797a4;font-size:11px">@vano5569</p></div></section>
+</main>
+<footer class="wrap"><span>© 2026 NOIR. ВСЕ ПРАВА ЗАЩИЩЕНЫ.</span><span>ТОЛЬКО ДЛЯ СОВЕРШЕННОЛЕТНИХ · 18+</span><a href="#top">НАВЕРХ ↑</a></footer>
+<script>
+function enterSite(){document.getElementById('ageGate').style.display='none';}
+function leaveSite(){document.getElementById('ageGate').innerHTML='<div class="age-card"><div class="logo">NOIR<span>.</span></div><h2>Доступ закрыт</h2><p>Пожалуйста, покиньте страницу. Она предназначена для посетителей старше 18 лет.</p></div>';}
+</script>
+</body></html>
